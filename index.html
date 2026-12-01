@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173f35">
+    <meta name="description" content="Un lugar para encontrar los deseos de cada persona de nuestro intercambio navideño.">
+    <title>Intercambio 2026 · Hecho con cariño</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="christmas.css?v=4">
+  </head>
+  <body>
+    <canvas class="snowfall" aria-hidden="true"></canvas>
+    <a class="skip-link" href="#participantes">Saltar a los participantes</a>
+    <div class="page">
+      <header class="site-header">
+        <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pausar animaciones de luces y cartas">
+          <svg class="icon motion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="pause-symbol" d="M9 6v12M15 6v12"/><path class="play-symbol" d="m9 5 10 7-10 7Z"/></svg>
+          <span class="motion-label">Pausar magia</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <h1 id="page-title">Querido<br><span>Santa…</span></h1>
+          </div>
+          <div class="christmas-scene" aria-label="Árbol navideño ilustrado con luces y regalos">
+            <svg class="tree-scene" viewBox="0 0 580 550" role="img" aria-labelledby="tree-title">
+              <title id="tree-title">Un árbol de Navidad como los de antes</title>
+              <defs>
+                <pattern id="window-stars" width="55" height="63" patternUnits="userSpaceOnUse"><circle cx="12" cy="20" r="2" fill="#fff3d5"/><circle cx="40" cy="48" r="1.5" fill="#fff3d5"/></pattern>
+              </defs>
+              <g class="winter-window">
+                <path d="M82 300V110a200 100 0 0 1 400 0v190Z" fill="#103d49" stroke="#649c9a" stroke-width="9"/>
+                <path d="M88 300V110a194 94 0 0 1 388 0v190Z" fill="url(#window-stars)"/>
+                <path d="m90 274 75-107 69 107 67-94 83 94 51-116 43 116v27H90Z" fill="#83b1ac"/>
+                <path d="m143 199 22-32 24 37-23-11Z m272-11 20-30 17 46-20-16Z" fill="#f5eed9"/>
+                <path d="M282 7v295M86 143h391" stroke="#649c9a" stroke-width="8"/>
+                <path d="M70 305h424" stroke="#b3ccc0" stroke-width="13" stroke-linecap="round"/>
+              </g>
+              <ellipse cx="290" cy="492" rx="242" ry="27" fill="#103d49"/>
+              <g class="tree">
+                <path d="m272 403-8 78h49l-7-78" fill="#9a553d"/>
+                <path d="M290 92c-21 49-45 70-83 104l29 3c-26 34-56 59-89 87l39 1c-25 34-58 66-100 94 34 15 64 20 95 17l-31 28c77 43 209 42 283 0l-32-29c34 2 62-4 89-17-43-29-76-62-102-93l40-1c-35-28-64-54-89-87l29-3c-37-34-62-56-78-104Z" fill="#38765a" stroke="#123f3a" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M290 105c-13 42-28 63-51 87l48 8-54 77 44 8-82 101 71 5-43 39c-30-2-53-8-73-15l31-28c-28 3-61-3-85-10 39-30 65-57 90-90l-39-1c36-31 62-53 89-87l-29-3c38-34 62-55 83-91Z" fill="#649253"/>
+                <path d="M243 195q43 27 95 9M191 280q81 49 195 9M132 372q154 72 306 1" fill="none" stroke="#e9bf63" stroke-width="8" stroke-linecap="round"/>
+                <g fill="#e66a56" stroke="#a63e37" stroke-width="2">
+                  <circle cx="266" cy="231" r="12"/><circle cx="355" cy="329" r="15"/><circle cx="206" cy="380" r="14"/><circle cx="306" cy="412" r="12"/>
+                </g>
+                <g fill="#8bccc1" stroke="#2d786d" stroke-width="2"><circle cx="320" cy="252" r="13"/><circle cx="238" cy="326" r="13"/><circle cx="391" cy="391" r="11"/></g>
+                <g fill="#fff1ca"><path d="M257 227h18v5h-18zM341 326h28v6h-28zM193 377h26v6h-26zM295 408h22v5h-22z"/></g>
+                <g class="tree-lights" fill="#ffdb79">
+                  <circle cx="263" cy="177" r="5"/><circle cx="310" cy="198" r="5"/><circle cx="224" cy="270" r="6"/><circle cx="278" cy="292" r="5"/><circle cx="365" cy="278" r="5"/><circle cx="177" cy="362" r="6"/><circle cx="277" cy="366" r="6"/><circle cx="331" cy="379" r="5"/><circle cx="416" cy="367" r="6"/><circle cx="244" cy="422" r="6"/><circle cx="354" cy="427" r="5"/>
+                </g>
+                <g class="tree-star"><path d="m290 53 12 26 29 3-22 20 6 29-25-15-26 15 6-29-22-20 30-3Z" fill="#f7cc69" stroke="#c18c3f" stroke-width="3"/><path d="m290 65 1 29 23-9-23 14-1 19-4-21-23-11 24 6Z" fill="#fff0b2"/></g>
+              </g>
+              <g class="gift gift-red"><path d="M110 443h91v61h-91Z" fill="#cf514c"/><path d="M105 435h101v17H105Z" fill="#e86d5c"/><path d="M148 435h15v69h-15Z" fill="#f7d483"/><path d="M155 436c-50-12-26-46 0-6 28-42 48-10 0 6" fill="none" stroke="#f7d483" stroke-width="7" stroke-linecap="round"/></g>
+              <g class="gift gift-gold"><path d="M365 445h88v62h-88Z" fill="#e9b650"/><path d="M359 436h100v17H359Z" fill="#f7d483"/><path d="M400 436h15v71h-15Z" fill="#cd5148"/><path d="M407 436c-44-20-23-44 0-5 27-39 48-13 0 5" fill="none" stroke="#cd5148" stroke-width="7" stroke-linecap="round"/></g>
+              <g class="gift gift-blue"><path d="M227 474h81v46h-81Z" fill="#83bcb3"/><path d="M222 467h91v14h-91Z" fill="#b5d4bc"/><path d="M262 467h12v53h-12Z" fill="#f8eed3"/><path d="M267 467c-35-12-20-33 0-5 20-29 35-10 0 5" fill="none" stroke="#f8eed3" stroke-width="6"/></g>
+            </svg>
+          </div>
+        </section>
+
+        <a class="scroll-invitation" href="#participantes">
+          <span>Por aquí están las cartitas</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+        <section class="wish-section" id="participantes" aria-labelledby="participants-title">
+          <div class="section-heading">
+            <div>
+              <h2 id="participants-title">Las cartitas</h2>
+              <p>Toca una para abrirla.</p>
+            </div>
+          </div>
+
+          <div class="people-grid">
+            <!-- TARJETA BASE: duplica un article por participante y cambia su id.
+              Foto: sustituye .avatar por <img class="avatar" src="assets/personas/nombre.jpg" alt="" width="56" height="56" loading="lazy">.
+              Regalos: sustituye los li de .wishlist por las preferencias reales.
+              Enlaces: dentro de cada li puedes añadir
+              <a class="gift-link" href="https://tienda.example/producto" target="_blank" rel="noopener noreferrer">Ver referencia (abre otra pestaña) ↗</a>.
+              Foto del regalo: <img class="gift-photo" src="assets/regalos/regalo.jpg" alt="Descripción del regalo" width="640" height="480" loading="lazy">.
+            -->
+            <article class="person-card" id="persona-1" aria-labelledby="nombre-1">
+              <header class="person-header">
+                <span class="avatar" aria-hidden="true">S</span>
+                <div><p class="card-label">Una sorpresa para</p><h3 id="nombre-1">Silvano</h3></div>
+              </header>
+              <div class="card-body">
+                <p class="letter-message">Este año te la pongo fácil: mi regalo cabe en un sobre, ¡pero viene con muchas posibilidades!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>Una tarjeta física Google Play de $500 MXN<span>Un poquito de saldo para darme un gusto en la Play Store. La puedes conseguir en OXXO.</span></li></ul>
+                <figure class="gift-reference">
+                  <img src="assets/regalos/google-play-fisica-oxxo.png" alt="Presentación física de la tarjeta Google Play en OXXO; la imagen muestra $100, el regalo solicitado es de $500 MXN" width="600" height="877" loading="lazy">
+                  <figcaption>Así luce la tarjeta física. Mi deseo es de <strong>$500 MXN</strong>.</figcaption>
+                </figure>
+                <div class="person-note"><p>Gracias, Santa. ¡Con eso ya me sacas una sonrisa esta Navidad!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Google Play · $500 MXN</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-2" aria-labelledby="nombre-2">
+              <header class="person-header"><span class="avatar" aria-hidden="true">C</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-2">Cecilia</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año me gustaría un regalo lleno de ternura: ¡una muñeca Reborn para consentir y arropar!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>Una muñeca Reborn<span>Presupuesto: <strong>$500 pesos</strong>.</span><span>Como la de la referencia: articulada, de 28 cm, con su ropita y una mantita rosa.</span></li></ul>
+                <figure class="gift-reference gift-reference-wide">
+                  <img src="assets/regalos/cecilia-reborn.webp" alt="Muñeca Reborn con gorrito, ropita y manta rosa, referencia de Cecilia" width="1088" height="952" loading="lazy">
+                </figure>
+                <a class="gift-link" href="https://www.mercadolibre.com.mx/muneca-reborn-articulada-generica-28-cm-con-ropa-y-manta/p/MLM2133857054?pdp_filters=item_id%3AMLM5800174720" target="_blank" rel="noopener noreferrer">Ver mi referencia <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                <div class="person-note"><p>Gracias, Santa. ¡Ya le tengo un lugarcito especial!</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Muñeca Reborn · Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card tone-yellow" id="persona-3" aria-labelledby="nombre-3">
+              <header class="person-header"><span class="avatar" aria-hidden="true">S</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-3">Silvana</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año me encantaría encontrar un par de libros bajo el árbol. ¡Ya les tengo un lugar reservado!</p>
+                <h4>Mi deseo esta Navidad</h4>
+                <ul class="wishlist"><li>El dúo de Haunting Adeline<span>Los dos libros de la publicación que dejo como referencia.</span></li></ul>
+                <a class="gift-link" href="https://www.mercadolibre.com.mx/haunting-adeline-nunca-te-dejare--te-encontrare-haunting-ad/up/MLMU5549013451?pdp_filters=item_id%3AMLM6429129448" target="_blank" rel="noopener noreferrer">Ver el dúo que quiero <span aria-hidden="true">↗</span><span class="sr-only"> en Mercado Libre (abre otra pestaña)</span></a>
+                <div class="person-note">
+                  <h4>Yo pongo la diferencia</h4>
+                  <p>El dúo me sale en <strong>$649</strong>. El regalo sigue siendo de <strong>$500</strong>; yo pongo los <strong>$149 restantes</strong>.</p>
+                </div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Regalo $500 MXN · Silvana aporta la diferencia</footer>
+            </article>
+            <article class="person-card tone-yellow" id="persona-4" aria-labelledby="nombre-4">
+              <header class="person-header"><span class="avatar" aria-hidden="true">M</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-4">Mariana</h3></div></header>
+              <div class="card-body">
+                <p class="letter-message">Este año quiero un poquito de apapacho: algo para peinarme bonito y un toque de color en los labios.</p>
+                <h4>Mi lista para Santa</h4>
+                <ul class="wishlist">
+                  <li>Cepillo secador de cabello 5 en 1 — Oro blanco
+                    <span>Multiestilizador de aire caliente de 1000 W, con 5 accesorios, iones negativos y 3 velocidades. Para secar, rizar, alisar y dar volumen.</span>
+                    <span>Precio de referencia: <strong>$370 pesos</strong>.</span>
+                    <a class="gift-link" href="https://www.amazon.com.mx/dp/B0HB5D4R1T" target="_blank" rel="noopener noreferrer">Ver cepillo en Amazon <span aria-hidden="true">↗</span><span class="sr-only"> (abre otra pestaña)</span></a>
+                  </li>
+                  <li>BISSÚ Cosméticos · Bálsamo Labial
+                    <span>Tono <strong>04 Mermelada de Zarzamora</strong>. Adicionado con péptidos, presentación de 15 g.</span>
+                  </li>
+                  <li>BISSÚ Cosméticos · Tinta para Labios
+                    <span>Tono <strong>04 Grosella</strong>, en formato de plumón.</span>
+                  </li>
+                </ul>
+                <div class="person-note"><h4>Los tonos sí importan</h4><p>Mermelada de Zarzamora para el bálsamo y Grosella para la tinta. Presupuesto del intercambio: <strong>$500 pesos</strong>.</p></div>
+              </div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Presupuesto $500 MXN</footer>
+            </article>
+            <article class="person-card" id="persona-5" aria-labelledby="nombre-5">
+              <header class="person-header"><span class="avatar" aria-hidden="true">E</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-5">Nombre por agregar</h3></div></header>
+              <div class="card-body"><h4>Su lista de deseos</h4><ul class="wishlist"><li>Primera idea de regalo<span>Aquí irá la descripción y, si hay, su enlace.</span></li><li>Otra cosa que le encantaría<span>Podemos añadir talla, color o modelo.</span></li></ul><div class="person-note"><h4>Un detalle que ayuda</h4><p>Aquí irán sus gustos o alguna pista para elegir.</p></div></div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Deseos por confirmar</footer>
+            </article>
+            <article class="person-card tone-pink" id="persona-6" aria-labelledby="nombre-6">
+              <header class="person-header"><span class="avatar" aria-hidden="true">F</span><div><p class="card-label">Una sorpresa para</p><h3 id="nombre-6">Nombre por agregar</h3></div></header>
+              <div class="card-body"><h4>Su lista de deseos</h4><ul class="wishlist"><li>Primera idea de regalo<span>Aquí irá la descripción y, si hay, su enlace.</span></li><li>Otra cosa que le encantaría<span>Podemos añadir talla, color o modelo.</span></li></ul><div class="person-note"><h4>Un detalle que ayuda</h4><p>Aquí irán sus gustos o alguna pista para elegir.</p></div></div>
+              <footer class="card-footer"><span class="status-dot" aria-hidden="true"></span>Deseos por confirmar</footer>
+            </article>
+          </div>
+        </section>
+      </main>
+        <footer class="site-footer closing">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          <p>Con mucho, mucho cariño.</p>
+        </footer>
+    </div>
+    <dialog class="letter-dialog" aria-labelledby="letter-name">
+      <div class="letter-sheet">
+        <header class="letter-toolbar">
+          <button class="close-letter" type="button" aria-label="Cerrar postal" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </header>
+        <div class="letter-intro">
+          <p class="letter-salutation">Querido Santa,</p>
+          <h2 id="letter-name"></h2>
+        </div>
+        <div class="letter-content"></div>
+        <footer class="letter-signature"><span>Con cariño,</span><p id="letter-signature-name"></p></footer>
+      </div>
+    </dialog>
+    <script src="postcards.js?v=4" defer></script>
+  </body>
+</html>
