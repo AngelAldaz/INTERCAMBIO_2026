@@ -157,6 +157,13 @@ h2 { font-weight: 400; font-size: 43px; letter-spacing: 0; }
 .gift-reference img { width: 150px; height: auto; margin-inline: auto; border-radius: 7px; box-shadow: 0 6px 14px #3e332625; }
 .gift-reference figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 .gift-reference-wide img { width: min(100%, 360px); }
+.secret-friend-title { font-size: clamp(60px, 6.8vw, 92px); }
+.secret-friend-title span { max-width: 9ch; line-height: 1; }
+.letter-cover > span:first-child { text-align: center; font-size: clamp(29px, 7vw, 44px); line-height: 1.1; padding-inline: 18px; }
+@media (max-width: 700px) {
+  .secret-friend-title { font-size: clamp(54px, 13vw, 80px); }
+  .secret-friend-title span { margin-inline: auto; }
+}
 .gift-link { gap: 8px; }
 .letter-toolbar { justify-content: flex-end; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
