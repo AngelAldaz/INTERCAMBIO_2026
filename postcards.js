@@ -83,6 +83,13 @@ async function closeLetter() {
   closing = false;
 }
 
+const peopleGrid = document.querySelector(".people-grid");
+const alphabeticalOrder = new Intl.Collator("es", { sensitivity: "base" });
+const sortedCards = [...peopleGrid.querySelectorAll(".person-card")].sort((a, b) =>
+  alphabeticalOrder.compare(a.querySelector("h3").textContent.trim(), b.querySelector("h3").textContent.trim())
+);
+peopleGrid.append(...sortedCards);
+
 if (typeof dialog.showModal === "function") {
   document.querySelectorAll(".person-card").forEach((card) => {
     const name = card.querySelector("h3").textContent;

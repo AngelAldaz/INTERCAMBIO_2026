@@ -30,3 +30,29 @@
 - Imágenes proporcionadas por el usuario desde su carpeta Descargas.
 - `andrea-twisted-peppermint.jpg`: original `twistedPEPERMINT.jpg`, 1600 × 1235 px.
 - `andrea-eucalyptus-spearmint.webp`: original `stresss bath and bpody.webp`, 500 × 500 px. Nombre de la línea leído en los envases: Stress Relief, Eucalyptus Spearmint.
+
+## Foto de Nora
+- `nora-funda-redmi-note-12-pro-5g.jpg`: imagen de la publicación proporcionada por el usuario, coincide con su referencia adjunta.
+- Producto: https://www.amazon.com.mx/dp/B0D9NDR6SN
+- Imagen: https://m.media-amazon.com/images/I/71IoiuaGV-L._AC_SL1500_.jpg
+
+## Foto del Profe
+- `profe-polo.webp`: imagen proporcionada por el usuario, 928 × 1152 px.
+- Referencia: polo K-Swiss PS006 negra con detalles azules.
+
+## Fotos de Jime
+- Archivos proporcionados por el usuario en `assets/regalos/`, utilizados sin recortar.
+- `lampara_cosmo.jpg`, 896 × 1120 px. Referencia: https://www.instagram.com/p/DeKs4FamNBQ/?img_index=4
+- `kit_skincare.webp`, 500 × 500 px.
+- `HAUS Florero Anhelo de vidrio.avif`, 940 × 1215 px.
+- `HAUS  Florero de cerámica.avif`, 940 × 1215 px (dos espacios tras HAUS).
+- `Set de brochas Face Base Set.avif`, 940 × 1215 px.
+
+## Bolsas de Nora
+- Fotos proporcionadas por el usuario en `assets/regalos/`.
+- `Nora-Tote Bolsa para Mujeres.jpg`, 755 × 575 px. Primera opción roja: https://www.amazon.com.mx/dp/B081SHVRCY
+- `nora-Bolso Bandolera para Mujer.jpg`, 385 × 487 px. Alternativa si no hay la primera: https://www.amazon.com.mx/dp/B0H3JDF4DT
+
+## Foto de Angel
+- `angel-ajedrez.webp`: imagen proporcionada por el usuario, 1200 × 721 px.
+- Referencia de ajedrez con peso, tablero de vinil y mochila.
